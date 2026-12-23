@@ -9,8 +9,21 @@ import {
   X,
   Check,
   Copy,
+  Eye,
+  EyeOff,
+  KeyRound,
+  Loader2,
+  Trash2,
 } from 'lucide-react';
 import {getSeedPoolStats} from '../data/seedPool';
+import {
+  checkOmdbAvailability,
+  clearOmdbApiKey,
+  getStoredOmdbApiKey,
+  isOmdbKeyFromEnv,
+  saveOmdbApiKey,
+  testOmdbApiKey,
+} from '../services/movieService';
 import {
   type BotDifficulty,
   type GameMode,
@@ -29,6 +42,7 @@ interface TitleScreenProps {
   onPlayer2NameChange: (name: string) => void;
   stats: MatchStats;
   omdbConfigured: boolean;
+  onOmdbStatusChange: (available: boolean, error?: string) => void;
   onStartMatch: () => void;
 }
 
@@ -43,10 +57,20 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
   onPlayer2NameChange,
   stats,
   omdbConfigured,
+  onOmdbStatusChange,
   onStartMatch,
 }) => {
   const [infoTab, setInfoTab] = useState<'rules' | 'android' | null>(null);
   const [copiedCmd, setCopiedCmd] = useState(false);
+  const [apiKeyInput, setApiKeyInput] = useState(() => getStoredOmdbApiKey());
+  const [hasSavedKey, setHasSavedKey] = useState(() => Boolean(getStoredOmdbApiKey()));
+  const [showKey, setShowKey] = useState(false);
+  const [testingKey, setTestingKey] = useState(false);
+  const [keyFeedback, setKeyFeedback] = useState<{
+    tone: 'success' | 'error';
+    text: string;
+  } | null>(null);
+  const keyFromEnv = isOmdbKeyFromEnv();
   const poolStats = getSeedPoolStats();
 
   const capCommands = `npm run build\nnpx cap add android\nnpx cap sync android\nnpx cap open android`;
@@ -56,6 +80,54 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
       setCopiedCmd(true);
       setTimeout(() => setCopiedCmd(false), 1800);
     });
+  };
+
+  const handleSaveKey = async () => {
+    const cleaned = saveOmdbApiKey(apiKeyInput);
+    setApiKeyInput(cleaned);
+    setHasSavedKey(Boolean(cleaned));
+    if (!cleaned) {
+      setKeyFeedback({tone: 'error', text: 'Enter a valid OMDb API key first.'});
+      if (keyFromEnv) {
+        const status = await checkOmdbAvailability();
+        onOmdbStatusChange(status.available, status.error);
+      } else {
+        onOmdbStatusChange(false);
+      }
+      return;
+    }
+
+    setTestingKey(true);
+    setKeyFeedback(null);
+    const status = await testOmdbApiKey(cleaned);
+    setTestingKey(false);
+
+    if (status.available) {
+      setKeyFeedback({
+        tone: 'success',
+        text: 'Key verified — OMDb Live Search & Posters Active.',
+      });
+      onOmdbStatusChange(true);
+    } else {
+      setKeyFeedback({
+        tone: 'error',
+        text: status.error || 'OMDb rejected this key.',
+      });
+      onOmdbStatusChange(false, status.error);
+    }
+  };
+
+  const handleClearKey = async () => {
+    clearOmdbApiKey();
+    setApiKeyInput('');
+    setHasSavedKey(false);
+    setKeyFeedback(null);
+    if (keyFromEnv) {
+      const status = await checkOmdbAvailability();
+      onOmdbStatusChange(status.available, status.error);
+    } else {
+      onOmdbStatusChange(false);
+    }
   };
 
   return (
@@ -279,8 +351,8 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
       {/* Quiet Footer */}
       <footer className="relative z-10 px-5 pb-[calc(var(--safe-bottom)+1rem)] pt-2 text-center text-xs text-slate-500">
         {omdbConfigured
-          ? `Live OMDb API active with permanent caching · ${poolStats.total} curated starter films ready`
-          : `${poolStats.total} curated starter films ready · Add OMDB_API_KEY in server secrets for live search & posters`}
+          ? 'OMDb Live Search & Posters Active'
+          : `${poolStats.total} curated starter films ready · Add your OMDb key in Android & API for live search & posters`}
       </footer>
 
       {/* Rules / Android Build Modal */}
@@ -389,16 +461,106 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
                       {capCommands}
                     </pre>
                   </div>
-                  <div>
-                    <p className="font-semibold text-white">Live OMDb API</p>
-                    <p className="mt-1 text-xs leading-relaxed text-slate-400">
-                      Set <span className="font-mono-num text-amber-200">OMDB_API_KEY</span> in
-                      server secrets to enable direct{' '}
-                      <span className="font-mono-num text-slate-200">omdbapi.com</span> search,
-                      posters, and full cast/crew hydration with permanent{' '}
+                  <div className="rounded-xl border border-white/10 bg-[#0B0F19]/80 p-4">
+                    <div className="flex items-center justify-between gap-2">
+                      <p className="inline-flex items-center gap-1.5 font-semibold text-white">
+                        <KeyRound className="h-4 w-4 text-amber-400" />
+                        <span>Live OMDb API Key</span>
+                      </p>
+                      <span
+                        className={`font-mono-num text-[11px] font-medium ${
+                          omdbConfigured ? 'text-emerald-400' : 'text-slate-400'
+                        }`}
+                      >
+                        {omdbConfigured ? 'Active' : 'Not connected'}
+                      </span>
+                    </div>
+                    <p className="mt-1.5 text-xs leading-relaxed text-slate-400">
+                      Calls <span className="font-mono-num text-slate-200">omdbapi.com</span>{' '}
+                      directly from your browser with permanent{' '}
                       <span className="font-mono-num text-slate-200">omdb_cache_v1</span>{' '}
-                      caching so the same movie is never requested twice.
+                      caching. Saved locally in{' '}
+                      <span className="font-mono-num text-amber-200">omdb_api_key</span>
+                      {keyFromEnv ? ' (VITE_OMDB_API_KEY is also set in build env).' : '.'}
                     </p>
+
+                    <div className="mt-3 flex flex-col gap-2 sm:flex-row">
+                      <div className="relative flex-1">
+                        <input
+                          type={showKey ? 'text' : 'password'}
+                          value={apiKeyInput}
+                          onChange={(e) => {
+                            setApiKeyInput(e.target.value);
+                            if (keyFeedback) setKeyFeedback(null);
+                          }}
+                          onKeyDown={(e) => {
+                            if (e.key === 'Enter' && !testingKey) {
+                              e.preventDefault();
+                              void handleSaveKey();
+                            }
+                          }}
+                          autoComplete="off"
+                          spellCheck={false}
+                          placeholder="Enter OMDb API key..."
+                          aria-label="OMDb API key"
+                          className="min-h-[44px] w-full rounded-xl border border-white/12 bg-[#111827] pl-3.5 pr-11 font-mono-num text-sm text-white placeholder:text-slate-500 focus:border-amber-400 focus:outline-none"
+                        />
+                        <button
+                          type="button"
+                          onClick={() => setShowKey((prev) => !prev)}
+                          aria-label={showKey ? 'Hide API key' : 'Show API key'}
+                          className="absolute right-1.5 top-1/2 inline-flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-lg text-slate-400 hover:bg-white/10 hover:text-white cursor-pointer"
+                        >
+                          {showKey ? (
+                            <EyeOff className="h-4 w-4" />
+                          ) : (
+                            <Eye className="h-4 w-4" />
+                          )}
+                        </button>
+                      </div>
+
+                      <div className="flex gap-2">
+                        <button
+                          type="button"
+                          onClick={() => void handleSaveKey()}
+                          disabled={testingKey}
+                          className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-4 text-xs font-bold text-[#0B0F19] transition-colors hover:bg-amber-400 disabled:opacity-60 sm:flex-none whitespace-nowrap cursor-pointer"
+                        >
+                          {testingKey ? (
+                            <>
+                              <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                              <span>Testing...</span>
+                            </>
+                          ) : (
+                            <span>Save Key</span>
+                          )}
+                        </button>
+                        {hasSavedKey && (
+                          <button
+                            type="button"
+                            onClick={() => void handleClearKey()}
+                            disabled={testingKey}
+                            aria-label="Clear saved API key"
+                            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-slate-300 transition-colors hover:bg-red-500/15 hover:text-red-300 disabled:opacity-60 cursor-pointer"
+                          >
+                            <Trash2 className="h-4 w-4" />
+                          </button>
+                        )}
+                      </div>
+                    </div>
+
+                    {keyFeedback && (
+                      <p
+                        role="status"
+                        className={`mt-2.5 text-xs font-medium ${
+                          keyFeedback.tone === 'success'
+                            ? 'text-emerald-400'
+                            : 'text-red-400'
+                        }`}
+                      >
+                        {keyFeedback.text}
+                      </p>
+                    )}
                   </div>
                 </div>
               )}

@@ -137,7 +137,7 @@ export default function App() {
         showToast(
           `OMDb: ${errMsg}`,
           'warning',
-          'Playing with curated starter pool. Update & activate OMDB_API_KEY in Secrets.',
+          'Playing with curated starter pool. Update & verify your key in Android & API.',
           5000
         );
         return;
@@ -150,12 +150,12 @@ export default function App() {
         return;
       }
       lastOmdbErrorRef.current = {msg: errMsg, ts: now};
-      showToast(`OMDb: ${errMsg}`, 'error', 'Check OMDB_API_KEY in server secrets or quota.', 4200);
+      showToast(`OMDb: ${errMsg}`, 'error', 'Check your OMDb key in Android & API or daily quota.', 4200);
     },
     [showToast]
   );
 
-  // Detect whether backend OMDb proxy has a working OMDB_API_KEY configured
+  // Detect whether a working OMDb API key is available via VITE_OMDB_API_KEY or localStorage
   useEffect(() => {
     let active = true;
     setOmdbAuthRejectedHandler((reason) => {
@@ -536,11 +536,11 @@ export default function App() {
         );
       } else if (typed.code === 'OMDB_ERROR') {
         const exactMsg = err instanceof Error ? err.message : 'OMDb request failed.';
-        triggerErrorShake(`OMDb: ${exactMsg}`, 'Check your server OMDB_API_KEY or daily quota.');
+        triggerErrorShake(`OMDb: ${exactMsg}`, 'Check your OMDb API key in Android & API or daily quota.');
       } else if (typed.code === 'OMDB_REQUIRED') {
         triggerErrorShake(
           'OMDb API key needed',
-          'Set OMDB_API_KEY in server secrets to search and hydrate live movies from OMDb.'
+          'Add your OMDb API key in Android & API settings to search and hydrate live movies.'
         );
       } else {
         const exactMsg = err instanceof Error ? err.message : 'Please try another title.';
@@ -717,6 +717,14 @@ export default function App() {
           onPlayer2NameChange={setPlayer2Name}
           stats={stats}
           omdbConfigured={omdbConfigured}
+          onOmdbStatusChange={(available, error) => {
+            setOmdbConfigured(available);
+            if (available) {
+              lastOmdbErrorRef.current = {msg: '', ts: 0};
+            } else if (error) {
+              lastOmdbErrorRef.current = {msg: 'INVALID_KEY', ts: Date.now()};
+            }
+          }}
           onStartMatch={startNewMatch}
         />
       </>
