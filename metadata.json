@@ -1,0 +1,6 @@
+{
+  "name": "CineLink",
+  "description": "Fast-paced Bollywood & Hollywood movie trivia battle (1980+, Hindi & English only). Link films by cast or crew before the 25-second clock expires.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

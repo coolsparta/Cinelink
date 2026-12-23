@@ -1,0 +1,1332 @@
+[
+  {
+    "imdbID": "tt0112870",
+    "Title": "Dilwale Dulhania Le Jayenge",
+    "Year": "1995",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Kajol, Amrish Puri, Anupam Kher, Farida Jalal, Mandira Bedi",
+    "Director": "Aditya Chopra",
+    "Writer": "Aditya Chopra, Javed Siddiqui"
+  },
+  {
+    "imdbID": "tt1187043",
+    "Title": "3 Idiots",
+    "Year": "2009",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Aamir Khan, R. Madhavan, Sharman Joshi, Kareena Kapoor, Boman Irani, Omi Vaidya",
+    "Director": "Rajkumar Hirani",
+    "Writer": "Abhijat Joshi, Rajkumar Hirani, Vidhu Vinod Chopra"
+  },
+  {
+    "imdbID": "tt0169102",
+    "Title": "Lagaan: Once Upon a Time in India",
+    "Year": "2001",
+    "Language": "Hindi, English",
+    "Poster": "N/A",
+    "Actors": "Aamir Khan, Gracy Singh, Rachel Shelley, Paul Blackthorne, Suhasini Mulay, Kulbhushan Kharbanda",
+    "Director": "Ashutosh Gowariker",
+    "Writer": "Ashutosh Gowariker, Kumar Dave, Sanjay Dayma"
+  },
+  {
+    "imdbID": "tt0248126",
+    "Title": "Kabhi Khushi Kabhie Gham...",
+    "Year": "2001",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Kajol, Hrithik Roshan, Amitabh Bachchan, Jaya Bachchan, Kareena Kapoor",
+    "Director": "Karan Johar",
+    "Writer": "Karan Johar, Sheena Parikh"
+  },
+  {
+    "imdbID": "tt1562872",
+    "Title": "Zindagi Na Milegi Dobara",
+    "Year": "2011",
+    "Language": "Hindi, English, Spanish",
+    "Poster": "N/A",
+    "Actors": "Hrithik Roshan, Farhan Akhtar, Abhay Deol, Katrina Kaif, Kalki Koechlin, Naseeruddin Shah",
+    "Director": "Zoya Akhtar",
+    "Writer": "Zoya Akhtar, Reema Kagti, Farhan Akhtar"
+  },
+  {
+    "imdbID": "tt3863552",
+    "Title": "Bajrangi Bhaijaan",
+    "Year": "2015",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Salman Khan, Harshaali Malhotra, Kareena Kapoor, Nawazuddin Siddiqui, Om Puri, Sharat Saxena",
+    "Director": "Kabir Khan",
+    "Writer": "V. Vijayendra Prasad, Kabir Khan, Parveez Sheikh"
+  },
+  {
+    "imdbID": "tt1024943",
+    "Title": "Om Shanti Om",
+    "Year": "2007",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Deepika Padukone, Arjun Rampal, Shreyas Talpade, Kirron Kher, Boman Irani",
+    "Director": "Farah Khan",
+    "Writer": "Farah Khan, Mayur Puri, Mushtaq Sheikh"
+  },
+  {
+    "imdbID": "tt1954470",
+    "Title": "Gangs of Wasseypur",
+    "Year": "2012",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Manoj Bajpayee, Nawazuddin Siddiqui, Tigmanshu Dhulia, Richa Chadha, Huma Qureshi, Pankaj Tripathi",
+    "Director": "Anurag Kashyap",
+    "Writer": "Zeishan Quadri, Akhilesh Jaiswal, Sachin Ladia, Anurag Kashyap"
+  },
+  {
+    "imdbID": "tt8108198",
+    "Title": "Andhadhun",
+    "Year": "2018",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ayushmann Khurrana, Tabu, Radhika Apte, Anil Dhawan, Manav Vij, Zakir Hussain",
+    "Director": "Sriram Raghavan",
+    "Writer": "Arijit Biswas, Yogesh Chandekar, Sriram Raghavan, Hemanth M. Rao"
+  },
+  {
+    "imdbID": "tt0292490",
+    "Title": "Dil Chahta Hai",
+    "Year": "2001",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Aamir Khan, Saif Ali Khan, Akshaye Khanna, Preity Zinta, Sonali Kulkarni, Dimple Kapadia",
+    "Director": "Farhan Akhtar",
+    "Writer": "Farhan Akhtar, Kassim Jagmagia"
+  },
+  {
+    "imdbID": "tt0172684",
+    "Title": "Kuch Kuch Hota Hai",
+    "Year": "1998",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Kajol, Rani Mukerji, Salman Khan, Anupam Kher, Archana Puran Singh",
+    "Director": "Karan Johar",
+    "Writer": "Karan Johar"
+  },
+  {
+    "imdbID": "tt5074352",
+    "Title": "Dangal",
+    "Year": "2016",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Aamir Khan, Sakshi Tanwar, Fatima Sana Shaikh, Sanya Malhotra, Aparshakti Khurana, Zaira Wasim",
+    "Director": "Nitesh Tiwari",
+    "Writer": "Piyush Gupta, Shreyas Jain, Nikhil Mehrotra, Nitesh Tiwari"
+  },
+  {
+    "imdbID": "tt2178470",
+    "Title": "Yeh Jawaani Hai Deewani",
+    "Year": "2013",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ranbir Kapoor, Deepika Padukone, Aditya Roy Kapur, Kalki Koechlin, Kunaal Roy Kapur, Farooq Shaikh",
+    "Director": "Ayan Mukerji",
+    "Writer": "Ayan Mukerji, Hussain Dalal"
+  },
+  {
+    "imdbID": "tt0871510",
+    "Title": "Chak De! India",
+    "Year": "2007",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Vidya Malvade, Sagarika Ghatge, Shilpa Shukla, Chitrashi Rawat, Tanya Abrol",
+    "Director": "Shimit Amin",
+    "Writer": "Jaideep Sahni"
+  },
+  {
+    "imdbID": "tt0367110",
+    "Title": "Swades",
+    "Year": "2004",
+    "Language": "Hindi, English",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Gayatri Joshi, Kishori Ballal, Rajesh Vivek, Daya Shankar Pandey, Makrand Deshpande",
+    "Director": "Ashutosh Gowariker",
+    "Writer": "M.G. Sathya, Ashutosh Gowariker, Yashodeep Nigudkar"
+  },
+  {
+    "imdbID": "tt15354916",
+    "Title": "Jawan",
+    "Year": "2023",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Nayanthara, Vijay Sethupathi, Deepika Padukone, Priyamani, Sanya Malhotra",
+    "Director": "Atlee",
+    "Writer": "Atlee, S. Ramana Girivasan, Sumit Arora"
+  },
+  {
+    "imdbID": "tt1188996",
+    "Title": "My Name Is Khan",
+    "Year": "2010",
+    "Language": "Hindi, English",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Kajol, Jimmy Sheirgill, Zarina Wahab, Tanay Chheda, Christopher B. Duncan",
+    "Director": "Karan Johar",
+    "Writer": "Shibani Bathija, Niranjan Iyengar"
+  },
+  {
+    "imdbID": "tt2338151",
+    "Title": "PK",
+    "Year": "2014",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Aamir Khan, Anushka Sharma, Sushant Singh Rajput, Boman Irani, Saurabh Shukla, Sanjay Dutt",
+    "Director": "Rajkumar Hirani",
+    "Writer": "Rajkumar Hirani, Abhijat Joshi"
+  },
+  {
+    "imdbID": "tt0164538",
+    "Title": "Dil Se..",
+    "Year": "1998",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Manisha Koirala, Preity Zinta, Raghuvir Yadav, Mita Vashisht, Gajraj Rao",
+    "Director": "Mani Ratnam",
+    "Writer": "Mani Ratnam, Tigmanshu Dhulia, Sujatha"
+  },
+  {
+    "imdbID": "tt0347304",
+    "Title": "Kal Ho Naa Ho",
+    "Year": "2003",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Preity Zinta, Saif Ali Khan, Jaya Bachchan, Sushma Seth, Reema Lagoo",
+    "Director": "Nikkhil Advani",
+    "Writer": "Karan Johar, Niranjan Iyengar"
+  },
+  {
+    "imdbID": "tt0420332",
+    "Title": "Veer-Zaara",
+    "Year": "2004",
+    "Language": "Hindi, Punjabi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Preity Zinta, Rani Mukerji, Amitabh Bachchan, Hema Malini, Manoj Bajpayee",
+    "Director": "Yash Chopra",
+    "Writer": "Aditya Chopra"
+  },
+  {
+    "imdbID": "tt0449994",
+    "Title": "Jodhaa Akbar",
+    "Year": "2008",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Hrithik Roshan, Aishwarya Rai Bachchan, Sonu Sood, Kulbhushan Kharbanda, Ila Arun, Raza Murad",
+    "Director": "Ashutosh Gowariker",
+    "Writer": "Haidar Ali, Ashutosh Gowariker, K.P. Saxena"
+  },
+  {
+    "imdbID": "tt0238936",
+    "Title": "Devdas",
+    "Year": "2002",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Aishwarya Rai Bachchan, Madhuri Dixit, Jackie Shroff, Kirron Kher, Smita Jaykar",
+    "Director": "Sanjay Leela Bhansali",
+    "Writer": "Saratchandra Chatterjee, Prakash Kapadia, Sanjay Leela Bhansali"
+  },
+  {
+    "imdbID": "tt0375611",
+    "Title": "Black",
+    "Year": "2005",
+    "Language": "Hindi, English",
+    "Poster": "N/A",
+    "Actors": "Amitabh Bachchan, Rani Mukerji, Shernaz Patel, Ayesha Kapur, Dhritiman Chatterjee, Nandana Sen",
+    "Director": "Sanjay Leela Bhansali",
+    "Writer": "Sanjay Leela Bhansali, Bhavani Iyer, Prakash Kapadia"
+  },
+  {
+    "imdbID": "tt0405508",
+    "Title": "Rang De Basanti",
+    "Year": "2006",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Aamir Khan, Siddharth, Sharman Joshi, R. Madhavan, Soha Ali Khan, Anupam Kher",
+    "Director": "Rakeysh Omprakash Mehra",
+    "Writer": "Rensil D'Silva, Rakeysh Omprakash Mehra, Kamlesh Pandey"
+  },
+  {
+    "imdbID": "tt0374887",
+    "Title": "Munna Bhai M.B.B.S.",
+    "Year": "2003",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Sanjay Dutt, Arshad Warsi, Boman Irani, Gracy Singh, Sunil Dutt, Jimmy Sheirgill",
+    "Director": "Rajkumar Hirani",
+    "Writer": "Vidhu Vinod Chopra, Rajkumar Hirani, Lajan Joseph, Abbas Tyrewala"
+  },
+  {
+    "imdbID": "tt0456144",
+    "Title": "Lage Raho Munna Bhai",
+    "Year": "2006",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Sanjay Dutt, Arshad Warsi, Vidya Balan, Boman Irani, Dilip Prabhavalkar, Jimmy Sheirgill",
+    "Director": "Rajkumar Hirani",
+    "Writer": "Abhijat Joshi, Rajkumar Hirani, Vidhu Vinod Chopra"
+  },
+  {
+    "imdbID": "tt0986264",
+    "Title": "Taare Zameen Par",
+    "Year": "2007",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Darsheel Safary, Aamir Khan, Tisca Chopra, Vipin Sharma, Sachet Engineer, Tanay Chheda",
+    "Director": "Aamir Khan",
+    "Writer": "Amole Gupte"
+  },
+  {
+    "imdbID": "tt1166100",
+    "Title": "Ghajini",
+    "Year": "2008",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Aamir Khan, Asin Thottumkal, Jiah Khan, Pradeep Rawat, Riyaz Khan, Tinnu Anand",
+    "Director": "A.R. Murugadoss",
+    "Writer": "A.R. Murugadoss, Piyush Mishra"
+  },
+  {
+    "imdbID": "tt1093370",
+    "Title": "Jab We Met",
+    "Year": "2007",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shahid Kapoor, Kareena Kapoor, Tarun Arora, Dara Singh, Pavan Malhotra, Saumya Tandon",
+    "Director": "Imtiaz Ali",
+    "Writer": "Imtiaz Ali"
+  },
+  {
+    "imdbID": "tt1839596",
+    "Title": "Rockstar",
+    "Year": "2011",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ranbir Kapoor, Nargis Fakhri, Shammi Kapoor, Kumud Mishra, Aditi Rao Hydari, Piyush Mishra",
+    "Director": "Imtiaz Ali",
+    "Writer": "Imtiaz Ali, Muazzam Beg"
+  },
+  {
+    "imdbID": "tt2082197",
+    "Title": "Barfi!",
+    "Year": "2012",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ranbir Kapoor, Priyanka Chopra Jonas, Ileana D'Cruz, Saurabh Shukla, Ashish Vidyarthi, Jisshu Sengupta",
+    "Director": "Anurag Basu",
+    "Writer": "Anurag Basu, Sanjeev Dutta"
+  },
+  {
+    "imdbID": "tt3148502",
+    "Title": "Tamasha",
+    "Year": "2015",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ranbir Kapoor, Deepika Padukone, Piyush Mishra, Javed Sheikh, Yash Sehgal, Arush Nand",
+    "Director": "Imtiaz Ali",
+    "Writer": "Imtiaz Ali"
+  },
+  {
+    "imdbID": "tt3735246",
+    "Title": "Bajirao Mastani",
+    "Year": "2015",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ranveer Singh, Deepika Padukone, Priyanka Chopra Jonas, Tanvi Azmi, Milind Soman, Vaibhav Tatwawaadi",
+    "Director": "Sanjay Leela Bhansali",
+    "Writer": "Prakash Kapadia, Nagnath S. Inamdar"
+  },
+  {
+    "imdbID": "tt5935704",
+    "Title": "Padmaavat",
+    "Year": "2018",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Deepika Padukone, Ranveer Singh, Shahid Kapoor, Aditi Rao Hydari, Jim Sarbh, Raza Murad",
+    "Director": "Sanjay Leela Bhansali",
+    "Writer": "Prakash Kapadia, Sanjay Leela Bhansali"
+  },
+  {
+    "imdbID": "tt3767372",
+    "Title": "Piku",
+    "Year": "2015",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Deepika Padukone, Amitabh Bachchan, Irrfan Khan, Moushumi Chatterjee, Jisshu Sengupta, Raghubir Yadav",
+    "Director": "Shoojit Sircar",
+    "Writer": "Juhi Chaturvedi"
+  },
+  {
+    "imdbID": "tt2350496",
+    "Title": "The Lunchbox",
+    "Year": "2013",
+    "Language": "Hindi, English",
+    "Poster": "N/A",
+    "Actors": "Irrfan Khan, Nimrat Kaur, Nawazuddin Siddiqui, Lillete Dubey, Nakul Vaid, Bharti Achrekar",
+    "Director": "Ritesh Batra",
+    "Writer": "Ritesh Batra, Vasan Bala"
+  },
+  {
+    "imdbID": "tt1821480",
+    "Title": "Kahaani",
+    "Year": "2012",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Vidya Balan, Parambrata Chatterjee, Nawazuddin Siddiqui, Indraneil Sengupta, Saswata Chatterjee, Dhritiman Chatterjee",
+    "Director": "Sujoy Ghosh",
+    "Writer": "Advaita Kala, Sujoy Ghosh, Suresh Nair"
+  },
+  {
+    "imdbID": "tt12844910",
+    "Title": "Pathaan",
+    "Year": "2023",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Deepika Padukone, John Abraham, Dimple Kapadia, Ashutosh Rana, Salman Khan",
+    "Director": "Siddharth Anand",
+    "Writer": "Shridhar Raghavan, Abbas Tyrewala, Siddharth Anand"
+  },
+  {
+    "imdbID": "tt15428134",
+    "Title": "Dunki",
+    "Year": "2023",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Taapsee Pannu, Vicky Kaushal, Boman Irani, Vikram Kochhar, Anil Grover",
+    "Director": "Rajkumar Hirani",
+    "Writer": "Abhijat Joshi, Rajkumar Hirani, Kanika Dhillon"
+  },
+  {
+    "imdbID": "tt2395469",
+    "Title": "Gully Boy",
+    "Year": "2019",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ranveer Singh, Alia Bhatt, Siddhant Chaturvedi, Kalki Koechlin, Vijay Raaz, Vijay Varma",
+    "Director": "Zoya Akhtar",
+    "Writer": "Zoya Akhtar, Reema Kagti, Vijay Maurya"
+  },
+  {
+    "imdbID": "tt3322420",
+    "Title": "Queen",
+    "Year": "2014",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Kangana Ranaut, Rajkummar Rao, Lisa Haydon, Mish Boyko, Jeffrey Ho, Marco Canadea",
+    "Director": "Vikas Bahl",
+    "Writer": "Vikas Bahl, Chaitally Parmar, Parveez Sheikh, Anvita Dutt"
+  },
+  {
+    "imdbID": "tt3390572",
+    "Title": "Haider",
+    "Year": "2014",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shahid Kapoor, Tabu, Shraddha Kapoor, Kay Kay Menon, Irrfan Khan, Narendra Jha",
+    "Director": "Vishal Bhardwaj",
+    "Writer": "Basharat Peer, Vishal Bhardwaj, William Shakespeare"
+  },
+  {
+    "imdbID": "tt0379370",
+    "Title": "Maqbool",
+    "Year": "2003",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Irrfan Khan, Tabu, Pankaj Kapur, Om Puri, Naseeruddin Shah, Piyush Mishra",
+    "Director": "Vishal Bhardwaj",
+    "Writer": "Abbas Tyrewala, Vishal Bhardwaj, William Shakespeare"
+  },
+  {
+    "imdbID": "tt0488414",
+    "Title": "Omkara",
+    "Year": "2006",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ajay Devgn, Kareena Kapoor, Saif Ali Khan, Konkona Sen Sharma, Vivek Oberoi, Naseeruddin Shah",
+    "Director": "Vishal Bhardwaj",
+    "Writer": "Vishal Bhardwaj, Robin Bhatt, Abhishek Chaubey, William Shakespeare"
+  },
+  {
+    "imdbID": "tt4900716",
+    "Title": "Kapoor & Sons",
+    "Year": "2016",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Sidharth Malhotra, Fawad Khan, Alia Bhatt, Rishi Kapoor, Ratna Pathak Shah, Rajat Kapoor",
+    "Director": "Shakun Batra",
+    "Writer": "Shakun Batra, Ayesha Devitre"
+  },
+  {
+    "imdbID": "tt4430212",
+    "Title": "Drishyam",
+    "Year": "2015",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ajay Devgn, Shriya Saran, Tabu, Rajat Kapoor, Ishita Dutta, Mrunal Jadhav",
+    "Director": "Nishikant Kamat",
+    "Writer": "Jeethu Joseph, Upendra Sidhaye"
+  },
+  {
+    "imdbID": "tt4934950",
+    "Title": "Talvar",
+    "Year": "2015",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Irrfan Khan, Konkona Sen Sharma, Neeraj Kabi, Sohum Shah, Tabu, Atul Kumar",
+    "Director": "Meghna Gulzar",
+    "Writer": "Vishal Bhardwaj"
+  },
+  {
+    "imdbID": "tt4635372",
+    "Title": "Masaan",
+    "Year": "2015",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Richa Chadha, Sanjay Mishra, Vicky Kaushal, Shweta Tripathi, Pankaj Tripathi, Vineet Kumar",
+    "Director": "Neeraj Ghaywan",
+    "Writer": "Varun Grover"
+  },
+  {
+    "imdbID": "tt1639426",
+    "Title": "Udaan",
+    "Year": "2010",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Rajat Barmecha, Ronit Roy, Ram Kapoor, Aayan Boradia, Manjot Singh, Anand Tiwari",
+    "Director": "Vikramaditya Motwane",
+    "Writer": "Vikramaditya Motwane, Anurag Kashyap, Satyanshu Singh"
+  },
+  {
+    "imdbID": "tt2424988",
+    "Title": "Lootera",
+    "Year": "2013",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ranveer Singh, Sonakshi Sinha, Vikrant Massey, Adil Hussain, Arif Zakaria, Barun Chanda",
+    "Director": "Vikramaditya Motwane",
+    "Writer": "Bhavani Iyer, Vikramaditya Motwane, Anurag Kashyap"
+  },
+  {
+    "imdbID": "tt10324144",
+    "Title": "Article 15",
+    "Year": "2019",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ayushmann Khurrana, Nassar, Manoj Pahwa, Kumud Mishra, Isha Talwar, Sayani Gupta",
+    "Director": "Anubhav Sinha",
+    "Writer": "Gaurav Solanki, Anubhav Sinha"
+  },
+  {
+    "imdbID": "tt7725596",
+    "Title": "Badhaai Ho",
+    "Year": "2018",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ayushmann Khurrana, Neena Gupta, Gajraj Rao, Sanya Malhotra, Surekha Sikri, Shardul Rana",
+    "Director": "Amit Ravindernath Sharma",
+    "Writer": "Shantanu Srivastava, Akshat Ghildial, Jyoti Kapoor"
+  },
+  {
+    "imdbID": "tt8108202",
+    "Title": "Stree",
+    "Year": "2018",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Rajkummar Rao, Shraddha Kapoor, Pankaj Tripathi, Aparshakti Khurana, Abhishek Banerjee, Atul Srivastava",
+    "Director": "Amar Kaushik",
+    "Writer": "Raj Nidimoru, Krishna D.K., Sumit Arora"
+  },
+  {
+    "imdbID": "tt8291224",
+    "Title": "Uri: The Surgical Strike",
+    "Year": "2019",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Vicky Kaushal, Paresh Rawal, Yami Gautam, Mohit Raina, Kirti Kulhari, Rajit Kapur",
+    "Director": "Aditya Dhar",
+    "Writer": "Aditya Dhar"
+  },
+  {
+    "imdbID": "tt23849204",
+    "Title": "12th Fail",
+    "Year": "2023",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Vikrant Massey, Medha Shankr, Anant Vijay Joshi, Anshumaan Pushkar, Priyanshu Chatterjee, Sanjay Bishnoi",
+    "Director": "Vidhu Vinod Chopra",
+    "Writer": "Vidhu Vinod Chopra, Jaskunwar Kohli, Anurag Pathak"
+  },
+  {
+    "imdbID": "tt2356180",
+    "Title": "Bhaag Milkha Bhaag",
+    "Year": "2013",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Farhan Akhtar, Sonam Kapoor, Pavan Malhotra, Art Malik, Divya Dutta, Prakash Raj",
+    "Director": "Rakeysh Omprakash Mehra",
+    "Writer": "Prasoon Joshi"
+  },
+  {
+    "imdbID": "tt5286444",
+    "Title": "Neerja",
+    "Year": "2016",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Sonam Kapoor, Shabana Azmi, Yogendra Tiku, Shekhar Ravjiani, Jim Sarbh, Abrar Zahoor",
+    "Director": "Ram Madhvani",
+    "Writer": "Saiwyn Quadras, Sanyuktha Chawla Shaikh"
+  },
+  {
+    "imdbID": "tt5571734",
+    "Title": "Pink",
+    "Year": "2016",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Amitabh Bachchan, Taapsee Pannu, Kirti Kulhari, Andrea Tariang, Angad Bedi, Piyush Mishra",
+    "Director": "Aniruddha Roy Chowdhury",
+    "Writer": "Ritesh Shah, Shoojit Sircar, Aniruddha Roy Chowdhury"
+  },
+  {
+    "imdbID": "tt6452574",
+    "Title": "Sanju",
+    "Year": "2018",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Ranbir Kapoor, Paresh Rawal, Manisha Koirala, Vicky Kaushal, Sonam Kapoor, Anushka Sharma",
+    "Director": "Rajkumar Hirani",
+    "Writer": "Rajkumar Hirani, Abhijat Joshi"
+  },
+  {
+    "imdbID": "tt7430722",
+    "Title": "War",
+    "Year": "2019",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Hrithik Roshan, Tiger Shroff, Vaani Kapoor, Ashutosh Rana, Anupriya Goenka, Dipannita Sharma",
+    "Director": "Siddharth Anand",
+    "Writer": "Shridhar Raghavan, Siddharth Anand, Abbas Tyrewala"
+  },
+  {
+    "imdbID": "tt0461936",
+    "Title": "Don",
+    "Year": "2006",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Priyanka Chopra Jonas, Arjun Rampal, Boman Irani, Om Puri, Kareena Kapoor",
+    "Director": "Farhan Akhtar",
+    "Writer": "Salim Khan, Javed Akhtar, Farhan Akhtar"
+  },
+  {
+    "imdbID": "tt0449999",
+    "Title": "Kabhi Alvida Naa Kehna",
+    "Year": "2006",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Rani Mukerji, Amitabh Bachchan, Abhishek Bachchan, Preity Zinta, Kirron Kher",
+    "Director": "Karan Johar",
+    "Writer": "Shibani Bathija, Karan Johar, Niranjan Iyengar"
+  },
+  {
+    "imdbID": "tt0499375",
+    "Title": "Guru",
+    "Year": "2007",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Abhishek Bachchan, Aishwarya Rai Bachchan, Mithun Chakraborty, Vidya Balan, R. Madhavan, Manoj Joshi",
+    "Director": "Mani Ratnam",
+    "Writer": "Mani Ratnam, Vijay Krishna Acharya"
+  },
+  {
+    "imdbID": "tt1230165",
+    "Title": "Rock On!!",
+    "Year": "2008",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Farhan Akhtar, Arjun Rampal, Purab Kohli, Luke Kenny, Prachi Desai, Shahana Goswami",
+    "Director": "Abhishek Kapoor",
+    "Writer": "Pubali Chaudhuri, Abhishek Kapoor, Farhan Akhtar"
+  },
+  {
+    "imdbID": "tt1327035",
+    "Title": "Dev.D",
+    "Year": "2009",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Abhay Deol, Mahie Gill, Kalki Koechlin, Dibyendu Bhattacharya, Nawazuddin Siddiqui, Parakh Madan",
+    "Director": "Anurag Kashyap",
+    "Writer": "Vikramaditya Motwane, Anurag Kashyap, Saratchandra Chatterjee"
+  },
+  {
+    "imdbID": "tt1280558",
+    "Title": "A Wednesday",
+    "Year": "2008",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Naseeruddin Shah, Anupam Kher, Jimmy Sheirgill, Deepal Shaw, Aamir Bashir, Kali Prasad Mukherjee",
+    "Director": "Neeraj Pandey",
+    "Writer": "Neeraj Pandey"
+  },
+  {
+    "imdbID": "tt0466460",
+    "Title": "Khosla Ka Ghosla!",
+    "Year": "2006",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Anupam Kher, Boman Irani, Parvin Dabas, Tara Sharma, Ranvir Shorey, Vinay Pathak",
+    "Director": "Dibakar Banerjee",
+    "Writer": "Jaideep Sahni"
+  },
+  {
+    "imdbID": "tt1292703",
+    "Title": "Oye Lucky! Lucky Oye!",
+    "Year": "2008",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Abhay Deol, Paresh Rawal, Neetu Chandra, Manu Rishi Chadha, Richa Chadha, Archana Puran Singh",
+    "Director": "Dibakar Banerjee",
+    "Writer": "Urmi Juvekar, Dibakar Banerjee"
+  },
+  {
+    "imdbID": "tt0195231",
+    "Title": "Satya",
+    "Year": "1998",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "J.D. Chakravarthy, Manoj Bajpayee, Urmila Matondkar, Paresh Rawal, Saurabh Shukla, Shefali Shah",
+    "Director": "Ram Gopal Varma",
+    "Writer": "Saurabh Shukla, Anurag Kashyap"
+  },
+  {
+    "imdbID": "tt0114234",
+    "Title": "Rangeela",
+    "Year": "1995",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Aamir Khan, Urmila Matondkar, Jackie Shroff, Gulshan Grover, Avtar Gill, Achyut Potdar",
+    "Director": "Ram Gopal Varma",
+    "Writer": "Ram Gopal Varma, Neeraj Vora, Sanjay Chhel"
+  },
+  {
+    "imdbID": "tt0109117",
+    "Title": "Andaz Apna Apna",
+    "Year": "1994",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Aamir Khan, Salman Khan, Raveena Tandon, Karisma Kapoor, Paresh Rawal, Shakti Kapoor",
+    "Director": "Rajkumar Santoshi",
+    "Writer": "Rajkumar Santoshi, Dilip Shukla"
+  },
+  {
+    "imdbID": "tt0104561",
+    "Title": "Jo Jeeta Wohi Sikandar",
+    "Year": "1992",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Aamir Khan, Ayesha Jhulka, Deepak Tijori, Pooja Bedi, Kulbhushan Kharbanda, Mamik Singh",
+    "Director": "Mansoor Khan",
+    "Writer": "Nasir Hussain, Mansoor Khan"
+  },
+  {
+    "imdbID": "tt0107966",
+    "Title": "Darr",
+    "Year": "1993",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Sunny Deol, Juhi Chawla, Shah Rukh Khan, Anupam Kher, Tanvi Azmi, Annu Kapoor",
+    "Director": "Yash Chopra",
+    "Writer": "Honey Irani, Javed Siddiqui"
+  },
+  {
+    "imdbID": "tt0106333",
+    "Title": "Baazigar",
+    "Year": "1993",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Kajol, Shilpa Shetty Kundra, Raakhee, Dalip Tahil, Johnny Lever",
+    "Director": "Abbas Alibhai Burmawalla, Mastan Alibhai Burmawalla",
+    "Writer": "Robin Bhatt, Akash Khurana, Javed Siddiqui"
+  },
+  {
+    "imdbID": "tt0118983",
+    "Title": "Dil To Pagal Hai",
+    "Year": "1997",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Madhuri Dixit, Karisma Kapoor, Akshay Kumar, Farida Jalal, Deven Verma",
+    "Director": "Yash Chopra",
+    "Writer": "Aditya Chopra, Tanuja Chandra, Pamela Chopra"
+  },
+  {
+    "imdbID": "tt0213890",
+    "Title": "Mohabbatein",
+    "Year": "2000",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Amitabh Bachchan, Shah Rukh Khan, Aishwarya Rai Bachchan, Uday Chopra, Jimmy Sheirgill, Jugal Hansraj",
+    "Director": "Aditya Chopra",
+    "Writer": "Aditya Chopra"
+  },
+  {
+    "imdbID": "tt0150992",
+    "Title": "Hum Dil De Chuke Sanam",
+    "Year": "1999",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Salman Khan, Ajay Devgn, Aishwarya Rai Bachchan, Vikram Gokhale, Smita Jaykar, Zohra Sehgal",
+    "Director": "Sanjay Leela Bhansali",
+    "Writer": "Pratap Karvat, Sanjay Leela Bhansali, Amrik Gill"
+  },
+  {
+    "imdbID": "tt0200087",
+    "Title": "Sarfarosh",
+    "Year": "1999",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Aamir Khan, Sonali Bendre, Naseeruddin Shah, Mukesh Rishi, Govind Namdev, Manoj Joshi",
+    "Director": "John Mathew Matthan",
+    "Writer": "John Mathew Matthan, Hriday Lani, Pathik Vats"
+  },
+  {
+    "imdbID": "tt0093578",
+    "Title": "Mr. India",
+    "Year": "1987",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Anil Kapoor, Sridevi, Amrish Puri, Satish Kaushik, Annu Kapoor, Ashok Kumar",
+    "Director": "Shekhar Kapur",
+    "Writer": "Salim Khan, Javed Akhtar"
+  },
+  {
+    "imdbID": "tt0109887",
+    "Title": "Hum Aapke Hain Koun..!",
+    "Year": "1994",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Madhuri Dixit, Salman Khan, Mohnish Bahl, Renuka Shahane, Anupam Kher, Reema Lagoo",
+    "Director": "Sooraj Barjatya",
+    "Writer": "Sooraj Barjatya"
+  },
+  {
+    "imdbID": "tt0396044",
+    "Title": "Dhoom",
+    "Year": "2004",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Abhishek Bachchan, John Abraham, Uday Chopra, Esha Deol, Rimi Sen, Manoj Joshi",
+    "Director": "Sanjay Gadhvi",
+    "Writer": "Vijay Krishna Acharya"
+  },
+  {
+    "imdbID": "tt0441048",
+    "Title": "Dhoom 2",
+    "Year": "2006",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Hrithik Roshan, Abhishek Bachchan, Aishwarya Rai Bachchan, Bipasha Basu, Uday Chopra, Rimi Sen",
+    "Director": "Sanjay Gadhvi",
+    "Writer": "Vijay Krishna Acharya, Aditya Chopra"
+  },
+  {
+    "imdbID": "tt0448206",
+    "Title": "Bunty Aur Babli",
+    "Year": "2005",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Abhishek Bachchan, Rani Mukerji, Amitabh Bachchan, Raj Babbar, Prem Chopra, Puneet Issar",
+    "Director": "Shaad Ali",
+    "Writer": "Aditya Chopra, Jaideep Sahni"
+  },
+  {
+    "imdbID": "tt1082868",
+    "Title": "Rab Ne Bana Di Jodi",
+    "Year": "2008",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Shah Rukh Khan, Anushka Sharma, Vinay Pathak, M.K. Raina, Bobby Parvez, Richa Pallod",
+    "Director": "Aditya Chopra",
+    "Writer": "Aditya Chopra"
+  },
+  {
+    "imdbID": "tt0439662",
+    "Title": "Fanaa",
+    "Year": "2006",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Aamir Khan, Kajol, Rishi Kapoor, Kirron Kher, Tabu, Sharat Saxena",
+    "Director": "Kunal Kohli",
+    "Writer": "Shibani Bathija, Kunal Kohli"
+  },
+  {
+    "imdbID": "tt0964516",
+    "Title": "Fashion",
+    "Year": "2008",
+    "Language": "Hindi",
+    "Poster": "N/A",
+    "Actors": "Priyanka Chopra Jonas, Kangana Ranaut, Mugdha Godse, Arbaaz Khan, Arjan Bajwa, Samir Soni",
+    "Director": "Madhur Bhandarkar",
+    "Writer": "Ajay Monga, Madhur Bhandarkar, Anuradha Tiwari"
+  },
+  {
+    "imdbID": "tt1010048",
+    "Title": "Slumdog Millionaire",
+    "Year": "2008",
+    "Language": "English, Hindi, French",
+    "Poster": "N/A",
+    "Actors": "Dev Patel, Freida Pinto, Anil Kapoor, Irrfan Khan, Madhur Mittal, Saurabh Shukla",
+    "Director": "Danny Boyle",
+    "Writer": "Simon Beaufoy, Vikas Swarup"
+  },
+  {
+    "imdbID": "tt0454876",
+    "Title": "Life of Pi",
+    "Year": "2012",
+    "Language": "English, Tamil, French, Japanese, Hindi",
+    "Poster": "N/A",
+    "Actors": "Suraj Sharma, Irrfan Khan, Tabu, Rafe Spall, Adil Hussain, Gerard Depardieu",
+    "Director": "Ang Lee",
+    "Writer": "David Magee, Yann Martel"
+  },
+  {
+    "imdbID": "tt0433416",
+    "Title": "The Namesake",
+    "Year": "2006",
+    "Language": "English, Bengali, Hindi",
+    "Poster": "N/A",
+    "Actors": "Kal Penn, Tabu, Irrfan Khan, Jacinda Barrett, Zuleikha Robinson, Ruma Guha Thakurta",
+    "Director": "Mira Nair",
+    "Writer": "Sooni Taraporevala, Jhumpa Lahiri"
+  },
+  {
+    "imdbID": "tt0369610",
+    "Title": "Jurassic World",
+    "Year": "2015",
+    "Language": "English",
+    "Poster": "N/A",
+    "Actors": "Chris Pratt, Bryce Dallas Howard, Irrfan Khan, Vincent D'Onofrio, Nick Robinson, Ty Simpkins",
+    "Director": "Colin Trevorrow",
+    "Writer": "Rick Jaffa, Amanda Silver, Colin Trevorrow, Derek Connolly"
+  },
+  {
+    "imdbID": "tt0948470",
+    "Title": "The Amazing Spider-Man",
+    "Year": "2012",
+    "Language": "English",
+    "Poster": "N/A",
+    "Actors": "Andrew Garfield, Emma Stone, Rhys Ifans, Irrfan Khan, Denis Leary, Martin Sheen",
+    "Director": "Marc Webb",
+    "Writer": "James Vanderbilt, Alvin Sargent, Steve Kloves"
+  },
+  {
+    "imdbID": "tt3062096",
+    "Title": "Inferno",
+    "Year": "2016",
+    "Language": "English, French, Italian, Turkish",
+    "Poster": "N/A",
+    "Actors": "Tom Hanks, Felicity Jones, Irrfan Khan, Omar Sy, Ben Foster, Sidse Babett Knudsen",
+    "Director": "Ron Howard",
+    "Writer": "David Koepp, Dan Brown"
+  },
+  {
+    "imdbID": "tt1229238",
+    "Title": "Mission: Impossible - Ghost Protocol",
+    "Year": "2011",
+    "Language": "English, Russian, French, Arabic, Swedish",
+    "Poster": "N/A",
+    "Actors": "Tom Cruise, Jeremy Renner, Simon Pegg, Paula Patton, Anil Kapoor, Lea Seydoux",
+    "Director": "Brad Bird",
+    "Writer": "Josh Appelbaum, Andre Nemec, Bruce Geller"
+  },
+  {
+    "imdbID": "tt1293847",
+    "Title": "xXx: Return of Xander Cage",
+    "Year": "2017",
+    "Language": "English, Russian, Hindi, Tagalog",
+    "Poster": "N/A",
+    "Actors": "Vin Diesel, Donnie Yen, Deepika Padukone, Samuel L. Jackson, Ruby Rose, Nina Dobrev",
+    "Director": "D.J. Caruso",
+    "Writer": "F. Scott Frazier, Rich Wilkes"
+  },
+  {
+    "imdbID": "tt10838180",
+    "Title": "The Matrix Resurrections",
+    "Year": "2021",
+    "Language": "English",
+    "Poster": "N/A",
+    "Actors": "Keanu Reeves, Carrie-Anne Moss, Yahya Abdul-Mateen II, Priyanka Chopra Jonas, Jonathan Groff, Neil Patrick Harris",
+    "Director": "Lana Wachowski",
+    "Writer": "Lana Wachowski, David Mitchell, Aleksandar Hemon"
+  },
+  {
+    "imdbID": "tt1469304",
+    "Title": "Baywatch",
+    "Year": "2017",
+    "Language": "English, Spanish",
+    "Poster": "N/A",
+    "Actors": "Dwayne Johnson, Zac Efron, Priyanka Chopra Jonas, Alexandra Daddario, Kelly Rohrbach, Jon Bass",
+    "Director": "Seth Gordon",
+    "Writer": "Damian Shannon, Mark Swift, Jay Scherick"
+  },
+  {
+    "imdbID": "tt1542344",
+    "Title": "127 Hours",
+    "Year": "2010",
+    "Language": "English, Italian",
+    "Poster": "N/A",
+    "Actors": "James Franco, Kate Mara, Amber Tamblyn, Clemence Poesy, Lizzy Caplan, Treat Williams",
+    "Director": "Danny Boyle",
+    "Writer": "Danny Boyle, Simon Beaufoy, Aron Ralston"
+  },
+  {
+    "imdbID": "tt6723592",
+    "Title": "Tenet",
+    "Year": "2020",
+    "Language": "English, Russian, Ukrainian, Estonian",
+    "Poster": "N/A",
+    "Actors": "John David Washington, Robert Pattinson, Elizabeth Debicki, Dimple Kapadia, Kenneth Branagh, Michael Caine",
+    "Director": "Christopher Nolan",
+    "Writer": "Christopher Nolan"
+  },
+  {
+    "imdbID": "tt0829459",
+    "Title": "A Mighty Heart",
+    "Year": "2007",
+    "Language": "English, Urdu, French",
+    "Poster": "N/A",
+    "Actors": "Angelina Jolie, Dan Futterman, Irrfan Khan, Archie Panjabi, Will Patton, Alyy Khan",
+    "Director": "Michael Winterbottom",
+    "Writer": "John Orloff, Mariane Pearl"
+  },
+  {
+    "imdbID": "tt0838221",
+    "Title": "The Darjeeling Limited",
+    "Year": "2007",
+    "Language": "English, Hindi, German, Tibetan",
+    "Poster": "N/A",
+    "Actors": "Owen Wilson, Adrien Brody, Jason Schwartzman, Amara Karan, Irrfan Khan, Natalie Portman",
+    "Director": "Wes Anderson",
+    "Writer": "Wes Anderson, Roman Coppola, Jason Schwartzman"
+  },
+  {
+    "imdbID": "tt3741834",
+    "Title": "Lion",
+    "Year": "2016",
+    "Language": "English, Hindi, Bengali",
+    "Poster": "N/A",
+    "Actors": "Dev Patel, Nicole Kidman, Rooney Mara, Sunny Pawar, Nawazuddin Siddiqui, Priyanka Bose",
+    "Director": "Garth Davis",
+    "Writer": "Luke Davies, Saroo Brierley"
+  },
+  {
+    "imdbID": "tt5461944",
+    "Title": "Hotel Mumbai",
+    "Year": "2018",
+    "Language": "English, Hindi, Punjabi, Urdu",
+    "Poster": "N/A",
+    "Actors": "Dev Patel, Armie Hammer, Nazanin Boniadi, Anupam Kher, Tilda Cobham-Hervey, Jason Isaacs",
+    "Director": "Anthony Maras",
+    "Writer": "John Collee, Anthony Maras"
+  },
+  {
+    "imdbID": "tt2980648",
+    "Title": "The Hundred-Foot Journey",
+    "Year": "2014",
+    "Language": "English, French, Hindi",
+    "Poster": "N/A",
+    "Actors": "Helen Mirren, Om Puri, Manish Dayal, Charlotte Le Bon, Amit Shah, Farzana Dua Elahe",
+    "Director": "Lasse Hallstrom",
+    "Writer": "Steven Knight, Richard C. Morais"
+  },
+  {
+    "imdbID": "tt0286499",
+    "Title": "Bend It Like Beckham",
+    "Year": "2002",
+    "Language": "English, Punjabi, Hindi",
+    "Poster": "N/A",
+    "Actors": "Parminder Nagra, Keira Knightley, Jonathan Rhys Meyers, Anupam Kher, Archie Panjabi, Juliet Stevenson",
+    "Director": "Gurinder Chadha",
+    "Writer": "Gurinder Chadha, Guljit Bindra, Paul Mayeda Berges"
+  },
+  {
+    "imdbID": "tt0265343",
+    "Title": "Monsoon Wedding",
+    "Year": "2001",
+    "Language": "Hindi, English, Punjabi",
+    "Poster": "N/A",
+    "Actors": "Naseeruddin Shah, Lillete Dubey, Shefali Shah, Vijay Raaz, Tillotama Shome, Randeep Hooda",
+    "Director": "Mira Nair",
+    "Writer": "Sabrina Dhawan"
+  },
+  {
+    "imdbID": "tt1375666",
+    "Title": "Inception",
+    "Year": "2010",
+    "Language": "English, Japanese, French",
+    "Poster": "N/A",
+    "Actors": "Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page, Tom Hardy, Ken Watanabe, Cillian Murphy",
+    "Director": "Christopher Nolan",
+    "Writer": "Christopher Nolan"
+  },
+  {
+    "imdbID": "tt0816692",
+    "Title": "Interstellar",
+    "Year": "2014",
+    "Language": "English",
+    "Poster": "N/A",
+    "Actors": "Matthew McConaughey, Anne Hathaway, Jessica Chastain, Michael Caine, Matt Damon, Timothee Chalamet",
+    "Director": "Christopher Nolan",
+    "Writer": "Jonathan Nolan, Christopher Nolan"
+  },
+  {
+    "imdbID": "tt0468569",
+    "Title": "The Dark Knight",
+    "Year": "2008",
+    "Language": "English, Mandarin",
+    "Poster": "N/A",
+    "Actors": "Christian Bale, Heath Ledger, Aaron Eckhart, Michael Caine, Maggie Gyllenhaal, Gary Oldman",
+    "Director": "Christopher Nolan",
+    "Writer": "Jonathan Nolan, Christopher Nolan, David S. Goyer"
+  },
+  {
+    "imdbID": "tt0372784",
+    "Title": "Batman Begins",
+    "Year": "2005",
+    "Language": "English, Mandarin",
+    "Poster": "N/A",
+    "Actors": "Christian Bale, Michael Caine, Ken Watanabe, Liam Neeson, Katie Holmes, Cillian Murphy",
+    "Director": "Christopher Nolan",
+    "Writer": "Bob Kane, David S. Goyer, Christopher Nolan"
+  },
+  {
+    "imdbID": "tt0482571",
+    "Title": "The Prestige",
+    "Year": "2006",
+    "Language": "English",
+    "Poster": "N/A",
+    "Actors": "Christian Bale, Hugh Jackman, Scarlett Johansson, Michael Caine, Rebecca Hall, David Bowie",
+    "Director": "Christopher Nolan",
+    "Writer": "Jonathan Nolan, Christopher Nolan, Christopher Priest"
+  },
+  {
+    "imdbID": "tt15398776",
+    "Title": "Oppenheimer",
+    "Year": "2023",
+    "Language": "English, German, Italian",
+    "Poster": "N/A",
+    "Actors": "Cillian Murphy, Emily Blunt, Matt Damon, Robert Downey Jr., Florence Pugh, Kenneth Branagh",
+    "Director": "Christopher Nolan",
+    "Writer": "Christopher Nolan, Kai Bird, Martin Sherwin"
+  },
+  {
+    "imdbID": "tt5013056",
+    "Title": "Dunkirk",
+    "Year": "2017",
+    "Language": "English, French, German",
+    "Poster": "N/A",
+    "Actors": "Fionn Whitehead, Barry Keoghan, Mark Rylance, Tom Hardy, Cillian Murphy, Kenneth Branagh",
+    "Director": "Christopher Nolan",
+    "Writer": "Christopher Nolan"
+  },
+  {
+    "imdbID": "tt1160419",
+    "Title": "Dune",
+    "Year": "2021",
+    "Language": "English, Mandarin",
+    "Poster": "N/A",
+    "Actors": "Timothee Chalamet, Rebecca Ferguson, Oscar Isaac, Zendaya, Josh Brolin, Jason Momoa",
+    "Director": "Denis Villeneuve",
+    "Writer": "Jon Spaihts, Denis Villeneuve, Eric Roth"
+  },
+  {
+    "imdbID": "tt15239678",
+    "Title": "Dune: Part Two",
+    "Year": "2024",
+    "Language": "English",
+    "Poster": "N/A",
+    "Actors": "Timothee Chalamet, Zendaya, Rebecca Ferguson, Javier Bardem, Josh Brolin, Florence Pugh",
+    "Director": "Denis Villeneuve",
+    "Writer": "Denis Villeneuve, Jon Spaihts, Frank Herbert"
+  },
+  {
+    "imdbID": "tt0371746",
+    "Title": "Iron Man",
+    "Year": "2008",
+    "Language": "English, Persian, Urdu, Arabic",
+    "Poster": "N/A",
+    "Actors": "Robert Downey Jr., Gwyneth Paltrow, Terrence Howard, Jeff Bridges, Jon Favreau, Clark Gregg",
+    "Director": "Jon Favreau",
+    "Writer": "Mark Fergus, Hawk Ostby, Art Marcum, Matt Holloway"
+  },
+  {
+    "imdbID": "tt4154796",
+    "Title": "Avengers: Endgame",
+    "Year": "2019",
+    "Language": "English, Japanese, Xhosa, German",
+    "Poster": "N/A",
+    "Actors": "Robert Downey Jr., Chris Evans, Mark Ruffalo, Chris Hemsworth, Scarlett Johansson, Jeremy Renner",
+    "Director": "Anthony Russo, Joe Russo",
+    "Writer": "Christopher Markus, Stephen McFeely, Stan Lee"
+  },
+  {
+    "imdbID": "tt0848228",
+    "Title": "The Avengers",
+    "Year": "2012",
+    "Language": "English, Russian, Hindi",
+    "Poster": "N/A",
+    "Actors": "Robert Downey Jr., Chris Evans, Scarlett Johansson, Jeremy Renner, Mark Ruffalo, Chris Hemsworth",
+    "Director": "Joss Whedon",
+    "Writer": "Joss Whedon, Zak Penn"
+  },
+  {
+    "imdbID": "tt0988045",
+    "Title": "Sherlock Holmes",
+    "Year": "2009",
+    "Language": "English, French",
+    "Poster": "N/A",
+    "Actors": "Robert Downey Jr., Jude Law, Rachel McAdams, Mark Strong, Eddie Marsan, Robert Maillet",
+    "Director": "Guy Ritchie",
+    "Writer": "Michael Robert Johnson, Anthony Peckham, Simon Kinberg"
+  },
+  {
+    "imdbID": "tt0382625",
+    "Title": "The Da Vinci Code",
+    "Year": "2006",
+    "Language": "English, French, Latin, Spanish",
+    "Poster": "N/A",
+    "Actors": "Tom Hanks, Audrey Tautou, Ian McKellen, Paul Bettany, Jean Reno, Alfred Molina",
+    "Director": "Ron Howard",
+    "Writer": "Akiva Goldsman, Dan Brown"
+  },
+  {
+    "imdbID": "tt0109830",
+    "Title": "Forrest Gump",
+    "Year": "1994",
+    "Language": "English",
+    "Poster": "N/A",
+    "Actors": "Tom Hanks, Robin Wright, Gary Sinise, Sally Field, Mykelti Williamson, Haley Joel Osment",
+    "Director": "Robert Zemeckis",
+    "Writer": "Winston Groom, Eric Roth"
+  },
+  {
+    "imdbID": "tt0120815",
+    "Title": "Saving Private Ryan",
+    "Year": "1998",
+    "Language": "English, French, German, Czech",
+    "Poster": "N/A",
+    "Actors": "Tom Hanks, Matt Damon, Tom Sizemore, Edward Burns, Barry Pepper, Vin Diesel",
+    "Director": "Steven Spielberg",
+    "Writer": "Robert Rodat"
+  },
+  {
+    "imdbID": "tt0162222",
+    "Title": "Cast Away",
+    "Year": "2000",
+    "Language": "English, Russian",
+    "Poster": "N/A",
+    "Actors": "Tom Hanks, Helen Hunt, Paul Sanchez, Lari White, Leonid Citer, David Allen Brooks",
+    "Director": "Robert Zemeckis",
+    "Writer": "William Broyles Jr."
+  },
+  {
+    "imdbID": "tt0264464",
+    "Title": "Catch Me If You Can",
+    "Year": "2002",
+    "Language": "English, French",
+    "Poster": "N/A",
+    "Actors": "Leonardo DiCaprio, Tom Hanks, Christopher Walken, Martin Sheen, Nathalie Baye, Amy Adams",
+    "Director": "Steven Spielberg",
+    "Writer": "Jeff Nathanson, Frank Abagnale Jr."
+  },
+  {
+    "imdbID": "tt0993846",
+    "Title": "The Wolf of Wall Street",
+    "Year": "2013",
+    "Language": "English, French",
+    "Poster": "N/A",
+    "Actors": "Leonardo DiCaprio, Jonah Hill, Margot Robbie, Matthew McConaughey, Kyle Chandler, Rob Reiner",
+    "Director": "Martin Scorsese",
+    "Writer": "Terence Winter, Jordan Belfort"
+  },
+  {
+    "imdbID": "tt0407887",
+    "Title": "The Departed",
+    "Year": "2006",
+    "Language": "English, Cantonese",
+    "Poster": "N/A",
+    "Actors": "Leonardo DiCaprio, Matt Damon, Jack Nicholson, Mark Wahlberg, Martin Sheen, Ray Winstone",
+    "Director": "Martin Scorsese",
+    "Writer": "William Monahan, Alan Mak, Felix Chong"
+  },
+  {
+    "imdbID": "tt0133093",
+    "Title": "The Matrix",
+    "Year": "1999",
+    "Language": "English",
+    "Poster": "N/A",
+    "Actors": "Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss, Hugo Weaving, Gloria Foster, Joe Pantoliano",
+    "Director": "Lana Wachowski, Lilly Wachowski",
+    "Writer": "Lilly Wachowski, Lana Wachowski"
+  },
+  {
+    "imdbID": "tt2911666",
+    "Title": "John Wick",
+    "Year": "2014",
+    "Language": "English, Russian, Hungarian",
+    "Poster": "N/A",
+    "Actors": "Keanu Reeves, Michael Nyqvist, Alfie Allen, Willem Dafoe, Dean Winters, Ian McShane",
+    "Director": "Chad Stahelski",
+    "Writer": "Derek Kolstad"
+  },
+  {
+    "imdbID": "tt0107290",
+    "Title": "Jurassic Park",
+    "Year": "1993",
+    "Language": "English, Spanish",
+    "Poster": "N/A",
+    "Actors": "Sam Neill, Laura Dern, Jeff Goldblum, Richard Attenborough, Samuel L. Jackson, Wayne Knight",
+    "Director": "Steven Spielberg",
+    "Writer": "Michael Crichton, David Koepp"
+  },
+  {
+    "imdbID": "tt0110912",
+    "Title": "Pulp Fiction",
+    "Year": "1994",
+    "Language": "English, Spanish, French",
+    "Poster": "N/A",
+    "Actors": "John Travolta, Uma Thurman, Samuel L. Jackson, Bruce Willis, Ving Rhames, Tim Roth",
+    "Director": "Quentin Tarantino",
+    "Writer": "Quentin Tarantino, Roger Avary"
+  },
+  {
+    "imdbID": "tt1853728",
+    "Title": "Django Unchained",
+    "Year": "2012",
+    "Language": "English, German, French, Italian",
+    "Poster": "N/A",
+    "Actors": "Jamie Foxx, Christoph Waltz, Leonardo DiCaprio, Kerry Washington, Samuel L. Jackson, Walton Goggins",
+    "Director": "Quentin Tarantino",
+    "Writer": "Quentin Tarantino"
+  },
+  {
+    "imdbID": "tt1745960",
+    "Title": "Top Gun: Maverick",
+    "Year": "2022",
+    "Language": "English",
+    "Poster": "N/A",
+    "Actors": "Tom Cruise, Miles Teller, Jennifer Connelly, Jon Hamm, Glen Powell, Ed Harris",
+    "Director": "Joseph Kosinski",
+    "Writer": "Ehren Kruger, Eric Warren Singer, Christopher McQuarrie"
+  },
+  {
+    "imdbID": "tt0172495",
+    "Title": "Gladiator",
+    "Year": "2000",
+    "Language": "English",
+    "Poster": "N/A",
+    "Actors": "Russell Crowe, Joaquin Phoenix, Connie Nielsen, Oliver Reed, Richard Harris, Djimon Hounsou",
+    "Director": "Ridley Scott",
+    "Writer": "David Franzoni, John Logan, William Nicholson"
+  }
+]
